@@ -16,15 +16,21 @@ from custom_components.brink_ventilation.core.brink_home_cloud import BrinkHomeC
 from custom_components.brink_ventilation.fan import (
     BrinkHomeLevelFanEntity,
     BrinkHomeVentilationFanEntity,
+)
+from custom_components.brink_ventilation.fan import (
     async_setup_entry as async_setup_fan_entry,
 )
 from custom_components.brink_ventilation.models import BrinkDeviceData
 from custom_components.brink_ventilation.number import (
     BrinkHomeNumberEntity,
+)
+from custom_components.brink_ventilation.number import (
     async_setup_entry as async_setup_number_entry,
 )
 from custom_components.brink_ventilation.select import (
     BrinkHomeSelectEntity,
+)
+from custom_components.brink_ventilation.select import (
     async_setup_entry as async_setup_select_entry,
 )
 from custom_components.brink_ventilation.sensor import (
